@@ -85,3 +85,17 @@ h1 {
   text-decoration: line-through;
   opacity: 0.7;
 }
+.task-input, .controls {
+  display: flex;
+  flex-wrap: wrap;  /* makes it mobile-friendly */
+  gap: 10px;
+  margin-bottom: 15px;
+}
+.task-input input, .controls input, 
+.task-input select, .controls select,
+#addTaskBtn {
+  flex: 1;  /* lets items resize evenly */
+  min-width: 120px; /* avoids shrinking too much */
+}
+
+
