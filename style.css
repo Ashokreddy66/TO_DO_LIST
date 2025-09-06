@@ -95,7 +95,7 @@ h1 {
 .task-input select, .controls select,
 #addTaskBtn {
   flex: 1;  /* lets items resize evenly */
-  min-width: 120px; /* avoids shrinking too much */
+  min-width: 50px; /* avoids shrinking too much */
 }
 
 
